@@ -1,0 +1,23 @@
+# Exotic Karts. Search engines and AI assistants are welcome to read and index this site.
+# Copying the site (its design, code, text or pictures) is not allowed. See https://exotickarts.com/terms.html
+
+User-agent: *
+Allow: /
+# one page per model is enough: build links that carry every pick are left out
+Disallow: /build.html?*&
+
+# AI search and assistants: welcome to read and index
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /build.html?*&
+
+Sitemap: https://exotickarts.com/sitemap.xml
