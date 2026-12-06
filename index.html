@@ -19,15 +19,15 @@
 <meta property="og:image:height" content="1131">
 <meta property="og:image:alt" content="The Exotic GT electric go-kart in white">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://exotickarts.com/#org","name":"Exotic Karts","url":"https://exotickarts.com/","logo":"https://exotickarts.com/img/brand/icon-512.png","email":"support@exotickarts.com"},{"@type":"WebSite","@id":"https://exotickarts.com/#site","name":"Exotic Karts","url":"https://exotickarts.com/","publisher":{"@id":"https://exotickarts.com/#org"}},{"@type":"Product","name":"Exotic GT","description":"Electric go-kart for adults with a low, wide body and a big rear wing. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/gt/front-white-stripe-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=gt","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","availability":"https://schema.org/OnlineOnly","url":"https://exotickarts.com/build.html?model=gt"}},{"@type":"Product","name":"Exotic Classic","description":"Electric go-kart for adults with round lights and a smooth round body. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/classic/front-red-clean-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=classic","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","availability":"https://schema.org/OnlineOnly","url":"https://exotickarts.com/build.html?model=classic"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://exotickarts.com/#org","name":"Exotic Karts","url":"https://exotickarts.com/","logo":"https://exotickarts.com/img/brand/icon-512.png","email":"support@exotickarts.com"},{"@type":"WebSite","@id":"https://exotickarts.com/#site","name":"Exotic Karts","url":"https://exotickarts.com/","publisher":{"@id":"https://exotickarts.com/#org"}},{"@type":"Product","name":"Exotic GT","description":"Electric go-kart for adults with a low, wide body and a big rear wing. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/gt/front-white-stripe-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=gt","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","availability":"https://schema.org/OnlineOnly","shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"USD"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"US"}},"url":"https://exotickarts.com/build.html?model=gt"}},{"@type":"Product","name":"Exotic Classic","description":"Electric go-kart for adults with round lights and a smooth round body. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/classic/front-red-clean-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=classic","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","availability":"https://schema.org/OnlineOnly","shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"USD"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"US"}},"url":"https://exotickarts.com/build.html?model=classic"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=9">
 <link rel="stylesheet" href="css/brand.css?v=2">
-<link rel="stylesheet" href="css/legal.css?v=3">
+<link rel="stylesheet" href="css/legal.css?v=4">
 <link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/home.css?v=4">
+<link rel="stylesheet" href="css/home.css?v=6">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -46,13 +46,16 @@
   <section class="hero" aria-labelledby="heroName">
     <picture>
       <source media="(max-width: 759px)" srcset="img/home/h01-hero-phone.jpg" width="1080" height="1935">
-      <img src="img/home/h01-hero.jpg" alt="The Exotic GT electric go-kart driving in the desert" width="2400" height="1340" fetchpriority="high">
+      <img src="img/home/hero-film-poster.jpg" alt="The Exotic GT electric go-kart and its driver on a city road" width="1920" height="1078" fetchpriority="high">
     </picture>
+    <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-src="img/home/hero-film.mp4"></video>
     <div class="hero-in on-grid">
       <h1 id="heroName">Exotic GT.</h1>
       <a class="btn btn-glass" id="heroGo" href="build.html?model=gt">Build yours</a>
     </div>
     <a class="hero-down" id="heroDown" href="#quick" aria-label="Scroll down"><span data-ic="adown"></span></a>
+    <button class="hero-pause" id="heroPause" type="button" aria-label="Pause video" hidden><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="i-pause" d="M8.5 5v14M15.5 5v14" fill="none" stroke="currentColor" stroke-width="1.25"/><path class="i-play" d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg></button>
+    <p class="hero-note on-grid"><span><span class="hero-note-film">Simulated footage. </span>Professional driver on a closed course. Do not attempt. Not street legal. For private land and closed tracks only.</span></p>
   </section>
 
   <section class="cont band" id="start" hidden>
@@ -85,7 +88,7 @@
     <h2 data-reveal>Choose your kart.</h2>
     <div class="range-grid" id="range"></div>
     <div class="range-dots" id="rangeDots" aria-hidden="true"></div>
-    <p class="range-note">*Price before options and delivery. Not street legal. For private land and closed tracks only.</p>
+    <p class="range-note">*Price before options. Free delivery. Not street legal. For private land and closed tracks only.</p>
   </section>
 
   <section class="split on-grid" data-reveal>
@@ -198,8 +201,8 @@
   <nav data-menu-list></nav>
 </dialog>
 
-<script src="js/config.js?v=12"></script>
-<script src="js/core.js?v=13"></script>
-<script src="js/home.js?v=14"></script>
+<script src="js/config.js?v=13"></script>
+<script src="js/core.js?v=14"></script>
+<script src="js/home.js?v=16"></script>
 </body>
 </html>
