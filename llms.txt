@@ -11,6 +11,7 @@
 - [Custom request](https://exotickarts.com/request.html): ask for a price on custom work.
 - [Returns and Cancelling](https://exotickarts.com/returns.html): free cancelling until we start building (10% after), 14-day returns, not driven, 25% restocking fee, buyer pays the truck back, custom work can not be returned.
 - [Shipping and Delivery](https://exotickarts.com/shipping.html): free delivery by truck on normal orders in the United States; custom orders get a delivery and build time quote; an adult 18+ signs.
+- [Privacy Policy](https://exotickarts.com/privacy.html): what we collect, who gets it (Stripe, Klarna if chosen, the truck company, our web and email hosts), no cookies of our own, we never sell it, email support@exotickarts.com to see or delete it.
 - [Terms of Use](https://exotickarts.com/terms.html)
 
 ## The karts
