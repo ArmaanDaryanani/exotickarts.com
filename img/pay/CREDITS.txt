@@ -1,0 +1,3 @@
+The payment-method pictures in this folder come from the open-source set "payment_icons" by Active Merchant
+(https://github.com/activemerchant/payment_icons), MIT licence. The marks belong to their owners.
+Show only the ones that are switched on at the payment company.

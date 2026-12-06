@@ -4,9 +4,10 @@
 
 ## Pages
 
-- [Choose your kart](https://exotickarts.com/): the two models side by side.
+- [Home](https://exotickarts.com/): the store's front page.
+- [Choose your kart](https://exotickarts.com/models.html): the two models side by side.
 - [Build the Exotic GT](https://exotickarts.com/build.html?model=gt): the modern kart, low and wide, with a big rear wing.
-- [Build the Exotic Classic](https://exotickarts.com/build.html?model=classic): the old-style kart with round lights and an open top.
+- [Build the Exotic Classic](https://exotickarts.com/build.html?model=classic): the old-style kart with round lights and a smooth round body.
 - [Custom request](https://exotickarts.com/request.html): ask for a price on custom work.
 - [Terms of Use](https://exotickarts.com/terms.html)
 

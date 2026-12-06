@@ -19,48 +19,178 @@
 <meta property="og:image:height" content="1131">
 <meta property="og:image:alt" content="The Exotic GT electric go-kart in white">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://exotickarts.com/#org","name":"Exotic Karts","url":"https://exotickarts.com/","logo":"https://exotickarts.com/img/brand/icon-512.png","email":"support@exotickarts.com"},{"@type":"WebSite","@id":"https://exotickarts.com/#site","name":"Exotic Karts","url":"https://exotickarts.com/","publisher":{"@id":"https://exotickarts.com/#org"}},{"@type":"Product","name":"Exotic GT","description":"Electric go-kart for adults with a low, wide body and a big rear wing. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/gt/front-white-stripe-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=gt","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","url":"https://exotickarts.com/build.html?model=gt"}},{"@type":"Product","name":"Exotic Classic","description":"Electric go-kart for adults with round lights and an open top. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/classic/front-red-clean-convertible.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=classic","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","url":"https://exotickarts.com/build.html?model=classic"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://exotickarts.com/#org","name":"Exotic Karts","url":"https://exotickarts.com/","logo":"https://exotickarts.com/img/brand/icon-512.png","email":"support@exotickarts.com"},{"@type":"WebSite","@id":"https://exotickarts.com/#site","name":"Exotic Karts","url":"https://exotickarts.com/","publisher":{"@id":"https://exotickarts.com/#org"}},{"@type":"Product","name":"Exotic GT","description":"Electric go-kart for adults with a low, wide body and a big rear wing. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/gt/front-white-stripe-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=gt","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","url":"https://exotickarts.com/build.html?model=gt"}},{"@type":"Product","name":"Exotic Classic","description":"Electric go-kart for adults with round lights and a smooth round body. 72 V lithium battery, up to 50 mph with the Sport motor, up to 31 miles of range, one or two seats.","image":"https://exotickarts.com/img/classic/front-red-clean-coupe.jpg","brand":{"@type":"Brand","name":"Exotic Karts"},"url":"https://exotickarts.com/build.html?model=classic","offers":{"@type":"Offer","price":"6099","priceCurrency":"USD","url":"https://exotickarts.com/build.html?model=classic"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=9">
 <link rel="stylesheet" href="css/brand.css?v=2">
-<link rel="stylesheet" href="css/legal.css?v=2">
+<link rel="stylesheet" href="css/legal.css?v=3">
+<link rel="stylesheet" href="css/menu.css?v=1">
+<link rel="stylesheet" href="css/home.css?v=4">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 </head>
-<body class="ov">
+<body class="home" id="top">
+
 
 <header class="hdr">
   <button class="hdr-menu" id="menuOpen" type="button" aria-haspopup="dialog"><span data-ic="menu"></span><span>Menu</span></button>
-  <a class="wordmark" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal.svg" alt="" width="253" height="30"><img class="wm-crest" src="img/brand/exotic-karts-shield.svg" alt="" width="31" height="40"></a>
+  <a class="wordmark" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal-white.svg" alt="" width="253" height="30"><img class="wm-crest" src="img/brand/exotic-karts-shield-white.svg" alt="" width="31" height="40"></a>
   <span></span>
 </header>
 
 <main>
-  <div class="ov-top">
-    <h1>Choose your kart</h1>
-    <h2>Then build it your way.</h2>
-  </div>
-  <div class="models" id="models"></div>
-  <section class="custom">
-    <div>
-      <h3>Made for you</h3>
-      <p id="customLine"></p>
+  <section class="hero" aria-labelledby="heroName">
+    <picture>
+      <source media="(max-width: 759px)" srcset="img/home/h01-hero-phone.jpg" width="1080" height="1935">
+      <img src="img/home/h01-hero.jpg" alt="The Exotic GT electric go-kart driving in the desert" width="2400" height="1340" fetchpriority="high">
+    </picture>
+    <div class="hero-in on-grid">
+      <h1 id="heroName">Exotic GT.</h1>
+      <a class="btn btn-glass" id="heroGo" href="build.html?model=gt">Build yours</a>
     </div>
-    <a class="btn btn-secondary" href="request.html">Custom request</a>
+    <a class="hero-down" id="heroDown" href="#quick" aria-label="Scroll down"><span data-ic="adown"></span></a>
+  </section>
+
+  <section class="cont band" id="start" hidden>
+    <div class="cont-card">
+      <div class="cont-pic"><img id="contPic" src="img/home/side.jpg" alt="" width="2000" height="1116" loading="lazy"></div>
+      <div class="cont-panel" data-reveal="late">
+        <h2 id="contTitle">Welcome back</h2>
+        <p id="contText">Do you want to keep going with your build?</p>
+        <div class="cont-btns">
+          <a class="btn btn-light" id="contGo" href="models.html">Continue your build</a>
+          <a class="btn btn-glass" id="contNew" href="models.html">Start a new build</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ready band" id="readySec" hidden>
+    <div data-reveal>
+      <h2>Start from a ready build.</h2>
+      <p class="sub">Pick one, then change anything you like.</p>
+    </div>
+    <div class="ready-grid" id="ready"></div>
+  </section>
+
+  <section class="teasers on-grid" id="quick" aria-label="Quick links">
+    <div class="row3" id="teasers"></div>
+  </section>
+
+  <section class="range" id="rangeSec">
+    <h2 data-reveal>Choose your kart.</h2>
+    <div class="range-grid" id="range"></div>
+    <div class="range-dots" id="rangeDots" aria-hidden="true"></div>
+    <p class="range-note">*Price before options and delivery. Not street legal. For private land and closed tracks only.</p>
+  </section>
+
+  <section class="split on-grid" data-reveal>
+    <img src="img/home/h11-band.jpg" alt="" width="1400" height="781" loading="lazy">
+    <div class="split-text">
+      <h2>Have a question?</h2>
+      <p>Write to us. We answer by email.</p>
+      <a class="btn btn-light" href="mailto:support@exotickarts.com">Email us</a>
+    </div>
+  </section>
+
+  <section class="ask band" aria-labelledby="askTitle">
+    <div class="ask-card">
+      <div class="ask-in">
+        <img class="ask-pic" src="img/home/h12-card.jpg" alt="" width="1900" height="633" loading="lazy">
+        <h2 id="askTitle" data-reveal>Tell us what you want.<br>We send you a price.</h2>
+        <form class="ask-form" id="askForm" action="request.html" data-reveal>
+          <label for="askText">Write it here. A body shape of your own, flame jets, air suspension, or anything else.</label>
+          <div class="ask-box">
+            <svg class="ask-ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 19l.9-3.6L16.6 4.7a1.5 1.5 0 0 1 2.1 0l.6.6a1.5 1.5 0 0 1 0 2.1L8.6 18.1 5 19zM14.8 6.5l2.7 2.7" fill="none" stroke="currentColor" stroke-width="1.25"/></svg>
+            <input id="askText" type="text" maxlength="300" placeholder="What do you want?" autocomplete="off" enterkeyhint="next">
+            <button class="ask-go" type="submit">Next</button>
+          </div>
+        </form>
+        <span class="ask-tag">Custom work</span>
+        <div class="ask-row" data-reveal>
+          <div class="ask-left">
+            <p class="ask-note">Tip: say which kart, which color, and what you want changed.</p>
+            <details class="ask-note ask-ideas">
+              <summary>Ideas<span data-ic="down"></span></summary>
+              <div class="ask-list">
+                <button type="button" data-idea="Flame jets at the back">Flame jets</button>
+                <button type="button" data-idea="Air suspension">Air suspension</button>
+                <button type="button" data-idea="A body shape of my own">A body shape of my own</button>
+              </div>
+            </details>
+          </div>
+          <div class="ask-note ask-right">
+            <p>Want to pick the parts yourself?</p>
+            <a class="btn btn-glass" href="models.html">Build your kart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a class="banner" href="models.html">
+    <picture>
+      <source media="(max-width: 759px)" srcset="img/home/h13-banner-phone.jpg" width="1080" height="1446">
+      <img src="img/home/h13-banner.jpg" alt="" width="2400" height="1340" loading="lazy">
+    </picture>
+    <div class="banner-in on-grid" data-reveal>
+      <h2>Build it your way</h2>
+      <p>Colors, seats, lights and power.</p>
+      <span class="arrow-link">Start your build <span data-ic="arrow"></span></span>
+    </div>
+  </a>
+  <section class="band tiles3" aria-label="What you can choose">
+    <div class="tiles3-row" id="tiles3">
+      <a class="tile" href="build.html?model=gt"><img src="img/home/h14-tile.jpg" alt="" width="900" height="1205" loading="lazy"><span>Colors</span><i data-ic="arrow"></i></a>
+      <a class="tile" href="build.html?model=gt"><img src="img/home/h15-tile.jpg" alt="" width="900" height="1205" loading="lazy"><span>Seats</span><i data-ic="arrow"></i></a>
+      <a class="tile" href="build.html?model=gt"><img src="img/home/h16-tile.jpg" alt="" width="900" height="1205" loading="lazy"><span>Power</span><i data-ic="arrow"></i></a>
+    </div>
+    <div class="tiles3-dots" id="tiles3Dots" aria-hidden="true"></div>
+  </section>
+
+  <section class="disc on-grid">
+    <h2 data-reveal>Discover</h2>
+    <div class="row3">
+      <a class="tile tile-s" data-reveal="tile" href="models.html"><picture><source media="(max-width: 999px)" srcset="img/home/h17-disc-phone.jpg"><img src="img/home/h17-disc.jpg" alt="" width="800" height="800" loading="lazy"></picture><span>All models</span><i data-ic="arrow"></i></a>
+      <a class="tile tile-s" data-reveal="tile" href="request.html"><picture><source media="(max-width: 999px)" srcset="img/home/h18-disc-phone.jpg"><img src="img/home/h18-disc.jpg" alt="" width="800" height="800" loading="lazy"></picture><span>Custom request</span><i data-ic="arrow"></i></a>
+      <a class="tile tile-s" data-reveal="tile" href="mailto:support@exotickarts.com"><picture><source media="(max-width: 999px)" srcset="img/home/h19-disc-phone.jpg"><img src="img/home/h19-disc.jpg" alt="" width="800" height="800" loading="lazy"></picture><span>Support</span><i data-ic="arrow"></i></a>
+    </div>
   </section>
 </main>
 
-<footer class="foot-site">
-  <ul class="foot-links">
-    <li><a href="mailto:support@exotickarts.com">support@exotickarts.com</a></li>
-    <li><a href="request.html">Custom request</a></li>
-    <li><a href="terms.html">Terms of Use</a></li>
-  </ul>
-  <p class="foot-copy">© 2026 Exotic Karts. All rights reserved. The design, code, text and pictures on this site may not be copied, by people or by AI tools.</p>
+<footer class="foot-home">
+  <a class="foot-up" href="#top"><span data-ic="up"></span>Scroll up</a>
+  <div class="foot-cols">
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="mailto:support@exotickarts.com">support@exotickarts.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Models</h3>
+      <ul id="footNav">
+        <li><a href="models.html">All models</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Custom work</h3>
+      <ul>
+        <li><a href="request.html">Custom request</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <p class="foot-copy">© 2026 Exotic Karts. All rights reserved. The design, code, text and pictures on this site may not be copied, by people or by AI tools.</p>
+    <ul class="foot-links2">
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </div>
+  <a class="wordmark foot-logo" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal-white.svg" alt="" width="253" height="30" loading="lazy"><img class="wm-crest" src="img/brand/exotic-karts-shield-white.svg" alt="" width="31" height="40" loading="lazy"></a>
 </footer>
 
 <dialog class="drawer" id="menu">
@@ -68,8 +198,8 @@
   <nav data-menu-list></nav>
 </dialog>
 
-<script src="js/config.js?v=9"></script>
-<script src="js/core.js?v=9"></script>
-<script src="js/home.js?v=9"></script>
+<script src="js/config.js?v=12"></script>
+<script src="js/core.js?v=13"></script>
+<script src="js/home.js?v=14"></script>
 </body>
 </html>

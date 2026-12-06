@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- © 2026 Exotic Karts. All rights reserved. This page, its design, code, text and pictures are not licensed for copying, cloning or reuse, by people or by AI tools. Terms: https://exotickarts.com/terms.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout</title>
+<meta name="robots" content="noindex, follow">
+<meta name="copyright" content="© 2026 Exotic Karts. All rights reserved.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=9">
+<link rel="stylesheet" href="css/brand.css?v=2">
+<link rel="stylesheet" href="css/legal.css?v=3">
+<link rel="stylesheet" href="css/menu.css?v=1">
+<link rel="stylesheet" href="css/checkout.css?v=2">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="hdr">
+  <button class="hdr-menu" id="menuOpen" type="button" aria-haspopup="dialog"><span data-ic="menu"></span><span>Menu</span></button>
+  <a class="wordmark" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal.svg" alt="" width="253" height="30"><img class="wm-crest" src="img/brand/exotic-karts-shield.svg" alt="" width="31" height="40"></a>
+  <span></span>
+</header>
+
+<main class="order co">
+  <a class="bar-link back" id="backToOrder" href="order.html"><span data-ic="back"></span>Back to your order</a>
+  <h1>Checkout</h1>
+
+  <form class="form co-form" id="coForm" novalidate>
+    <section class="co-sec" aria-labelledby="s1">
+      <h2 id="s1"><span class="co-n">1</span>Your details</h2>
+      <div class="grid2">
+        <label class="field"><span>First name</span><input type="text" name="first" autocomplete="given-name" maxlength="60"><small class="err" aria-live="polite"></small></label>
+        <label class="field"><span>Last name</span><input type="text" name="last" autocomplete="family-name" maxlength="60"><small class="err" aria-live="polite"></small></label>
+      </div>
+      <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email" maxlength="120"><small class="err" aria-live="polite"></small></label>
+      <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="24"><small class="err" aria-live="polite"></small></label>
+      <p class="fine">We use these to send your receipt and to set up delivery.</p>
+    </section>
+
+    <section class="co-sec" aria-labelledby="s2">
+      <h2 id="s2"><span class="co-n">2</span>Delivery address</h2>
+      <label class="field"><span>Street address</span><input type="text" name="line1" autocomplete="address-line1" maxlength="120"><small class="err" aria-live="polite"></small></label>
+      <label class="field"><span>Apartment, unit or gate code (optional)</span><input type="text" name="line2" autocomplete="address-line2" maxlength="120"><small class="err" aria-live="polite"></small></label>
+      <div class="grid3">
+        <label class="field"><span>City</span><input type="text" name="city" autocomplete="address-level2" maxlength="80"><small class="err" aria-live="polite"></small></label>
+        <label class="field"><span>State</span><select name="state" autocomplete="address-level1"><option value="">Pick a state</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select><small class="err" aria-live="polite"></small></label>
+        <label class="field"><span>ZIP code</span><input type="text" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="5"><small class="err" aria-live="polite"></small></label>
+      </div>
+      <label class="field"><span>Anything the driver should know? (optional)</span><input type="text" name="notes" maxlength="200"><small class="err" aria-live="polite"></small></label>
+      <p class="fine">We ship in the United States.</p>
+    </section>
+
+    <section class="co-sec" aria-labelledby="s3">
+      <h2 id="s3"><span class="co-n">3</span>Payment</h2>
+      <div class="payswitch" id="paySwitch" role="radiogroup" aria-label="How do you want to pay?">
+        <button type="button" role="radio" data-pay="card" aria-checked="true">Pay in full</button>
+        <button type="button" role="radio" data-pay="klarna" aria-checked="false">Pay monthly</button>
+      </div>
+      <p class="fine" id="payHow"></p>
+      <div id="payIcons"></div>
+      <div class="paybox" id="payEl" hidden></div>
+      <div class="status" id="payOff" hidden><b>Payment is not switched on yet.</b><span>You can not place an order today. Questions? Write to support@exotickarts.com.</span></div>
+    </section>
+
+    <section class="co-sec co-end">
+      <ul class="co-fine" id="finePrint" hidden></ul>
+      <label class="agree"><input type="checkbox" name="agree"><span>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a>.</span></label>
+      <small class="err" id="agreeErr" aria-live="polite"></small>
+      <div class="due"><span>Due today</span><b id="due"></b></div>
+      <button class="btn btn-primary btn-block" type="submit" id="place">Place order</button>
+      <div class="status status-bad" id="payErr" role="alert" hidden><b></b><span></span></div>
+    </section>
+  </form>
+
+  <aside class="co-side">
+    <div class="stage is-first" id="stage">
+      <img class="stage-img" alt="">
+      <div class="stage-empty"><b></b><span>Picture coming</span></div>
+    </div>
+    <div class="sum-panel">
+      <div class="sum-total"><span id="modelName"></span><b id="total"></b></div>
+      <dl class="lines" id="lines"></dl>
+      <details class="co-picks">
+        <summary><span>Your picks</span><span class="pill" id="count"></span><span class="chev" data-ic="down"></span></summary>
+        <ul id="sumList"></ul>
+      </details>
+      <a class="link" id="editBuild" href="build.html">Change your build</a>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot-site">
+  <ul class="foot-links">
+    <li><a href="mailto:support@exotickarts.com">support@exotickarts.com</a></li>
+    <li><a href="request.html">Custom request</a></li>
+    <li><a href="terms.html">Terms of Use</a></li>
+  </ul>
+  <p class="foot-copy">© 2026 Exotic Karts. All rights reserved. The design, code, text and pictures on this site may not be copied, by people or by AI tools.</p>
+</footer>
+
+<dialog class="drawer" id="menu">
+  <button class="x" type="button" data-close aria-label="Close menu"><span data-ic="close"></span></button>
+  <nav data-menu-list></nav>
+</dialog>
+
+<script src="js/config.js?v=12"></script>
+<script src="js/core.js?v=13"></script>
+<script src="js/checkout.js?v=11"></script>
+</body>
+</html>
