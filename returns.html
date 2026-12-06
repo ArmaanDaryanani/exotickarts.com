@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- © 2026 Exotic Karts. All rights reserved. This page, its design, code, text and pictures are not licensed for copying, cloning or reuse, by people or by AI tools. Terms: https://exotickarts.com/terms.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Returns and Cancelling – Exotic Karts</title>
+<meta name="description" content="How to cancel an order or return an Exotic Karts go-kart: free cancelling until we start building, 14-day returns with a 25% restocking fee, custom work can not be returned.">
+<link rel="canonical" href="https://exotickarts.com/returns.html">
+<meta name="copyright" content="© 2026 Exotic Karts. All rights reserved.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=10">
+<link rel="stylesheet" href="css/brand.css?v=2">
+<link rel="stylesheet" href="css/legal.css?v=4">
+<link rel="stylesheet" href="css/menu.css?v=1">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+</head>
+<body id="top">
+
+<header class="hdr">
+  <button class="hdr-menu" id="menuOpen" type="button" aria-haspopup="dialog"><span data-ic="menu"></span><span>Menu</span></button>
+  <a class="wordmark" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal.svg" alt="" width="253" height="30"><img class="wm-crest" src="img/brand/exotic-karts-shield.svg" alt="" width="31" height="40"></a>
+  <span></span>
+</header>
+
+<main class="legal">
+  <a class="bar-link back" href="models.html"><span data-ic="back"></span>All models</a>
+  <h1>Returns and Cancelling</h1>
+  <p class="date">Updated December 6, 2026</p>
+
+  <h2>Cancel an order</h2>
+  <ul>
+    <li>You can cancel for free until we start building your kart. You get all your money back.</li>
+    <li>We email you on the day we start building.</li>
+    <li>After we start building, you can still cancel, but we keep 10% of the price.</li>
+    <li>If we can not ship your kart by the date we gave you, we email you first. You can then cancel and get all your money back.</li>
+  </ul>
+
+  <h2>Return a kart</h2>
+  <p>If you change your mind, you can send your kart back.</p>
+  <ul>
+    <li>Ask us within 14 days after it is delivered. Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</li>
+    <li>The kart must not have been driven. It must be in its crate, with every part and paper.</li>
+    <li>We keep a 25% restocking fee.</li>
+    <li>You pay for the truck that takes it back. We book the truck and tell you the price first.</li>
+    <li>Delivery was free, so there is no delivery charge to give back.</li>
+    <li>We send your refund to the card or account you paid with. It goes out within 10 business days after the kart reaches us and we check it.</li>
+  </ul>
+
+  <h2>If you turn the truck away</h2>
+  <p>If you refuse the delivery, it counts as a return. The 25% fee and the cost of the truck back apply.</p>
+
+  <h2>Custom work can not be returned</h2>
+  <p>Custom work is anything we quote for you, like your own color, your own body, flame jets or air suspension. Once we start building it, it can not be returned.</p>
+  <p>The choices on the build page, like color, stripes and seats, are not custom work.</p>
+
+  <h2>A written copy</h2>
+  <p>You can ask us for a written copy of this policy. Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</p>
+</main>
+
+<footer class="foot-home">
+  <a class="foot-up" href="#top"><span data-ic="up"></span>Scroll up</a>
+  <div class="foot-cols">
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="mailto:support@exotickarts.com">support@exotickarts.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Models</h3>
+      <ul id="footNav">
+        <li><a href="models.html">All models</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Custom work</h3>
+      <ul>
+        <li><a href="request.html">Custom request</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <p class="foot-copy">© 2026 Exotic Karts. All rights reserved. The design, code, text and pictures on this site may not be copied, by people or by AI tools.</p>
+    <ul class="foot-links2">
+      <li><a href="returns.html">Returns and Cancelling</a></li>
+      <li><a href="shipping.html">Shipping and Delivery</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+    </ul>
+  </div>
+  <a class="wordmark foot-logo" href="index.html" aria-label="Exotic Karts home"><img class="wm-full" src="img/brand/exotic-karts-logo-horizontal-white.svg" alt="" width="253" height="30" loading="lazy"><img class="wm-crest" src="img/brand/exotic-karts-shield-white.svg" alt="" width="31" height="40" loading="lazy"></a>
+</footer>
+
+<dialog class="drawer" id="menu">
+  <button class="x" type="button" data-close aria-label="Close menu"><span data-ic="close"></span></button>
+  <nav data-menu-list></nav>
+</dialog>
+
+<script src="js/config.js?v=15"></script>
+<script src="js/core.js?v=14"></script>
+<script>
+  document.querySelectorAll("[data-ic]").forEach(function (n) { n.replaceWith(Kart.icon(n.getAttribute("data-ic"))); });
+  Kart.mountHeader();
+</script>
+</body>
+</html>
