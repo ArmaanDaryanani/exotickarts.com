@@ -10,11 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="stylesheet" href="css/site.css?v=12">
 <link rel="stylesheet" href="css/brand.css?v=2">
 <link rel="stylesheet" href="css/legal.css?v=5">
 <link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/checkout.css?v=2">
+<link rel="stylesheet" href="css/checkout.css?v=3">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -31,12 +31,15 @@
 <main class="order">
   <a class="bar-link back" id="backToBuild" href="build.html"><span data-ic="back"></span>Back to your build</a>
   <h1>Your order</h1>
-  <div class="stage is-first" id="stage">
-    <img class="stage-img" alt="">
-    <div class="stage-empty"><b></b><span>Picture coming</span></div>
+  <div class="views">
+    <div class="stage is-first" id="stage">
+      <img class="stage-img" alt="">
+      <div class="stage-empty"><b></b><span>Picture coming</span></div>
+    </div>
+    <div class="view-row" id="viewRow" hidden></div>
   </div>
   <div>
-    <div class="eq-in"><div class="eq-grp"><h3><span id="modelName"></span><span class="pill" id="count"></span></h3><ul id="sumList"></ul></div></div>
+    <div class="eq-in"><div class="eq-grp"><h3><span id="modelName"></span><span class="pill" id="count"></span></h3><ul class="sum-grid" id="sumList"></ul></div></div>
     <div class="sum-panel">
       <div class="sum-total"><span>Total</span><b id="total"></b></div>
       <dl class="lines" id="lines"></dl>
@@ -95,8 +98,8 @@
   <nav data-menu-list></nav>
 </dialog>
 
-<script src="js/config.js?v=19"></script>
-<script src="js/core.js?v=16"></script>
-<script src="js/order.js?v=12"></script>
+<script src="js/config.js?v=21"></script>
+<script src="js/core.js?v=18"></script>
+<script src="js/order.js?v=13"></script>
 </body>
 </html>

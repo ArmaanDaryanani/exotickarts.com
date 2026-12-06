@@ -1,6 +1,6 @@
 # Exotic Karts
 
-> Exotic Karts sells electric go-karts shaped like real supercars, for adults, in the United States. There are two models, each from $6,099. Buyers build their kart on the site: color, livery, body, interior, seats, lights and power, and the price changes as they pick. Custom work, like a body made just for you, flame jets from the tailpipes, air suspension or any color, is priced on request.
+> Exotic Karts sells electric go-karts shaped like real supercars, for adults, in the United States. There are two models, each from $6,099. Buyers build their kart on the site: color, livery, body, interior, seats, lights and power, and the price changes as they pick. Custom work, like a body made just for you, flame jets from the tailpipes, air suspension or any color, can be picked too: the buyer orders and pays for the kart now, and each custom request is priced and billed separately, after the order. Every kart is delivered within 22 days of the order.
 
 ## Pages
 
@@ -8,9 +8,9 @@
 - [Choose your kart](https://exotickarts.com/models.html): the two models side by side.
 - [Build the Exotic GT](https://exotickarts.com/build.html?model=gt): the modern kart, low and wide, with a big rear wing.
 - [Build the Exotic Classic](https://exotickarts.com/build.html?model=classic): the old-style kart with round lights and a smooth round body.
-- [Custom request](https://exotickarts.com/request.html): ask for a price on custom work.
+- [Custom request](https://exotickarts.com/request.html): ask about custom work before ordering.
 - [Returns and Cancelling](https://exotickarts.com/returns.html): free cancelling until we start building (10% after), 14-day returns, not driven, 25% restocking fee, buyer pays the truck back, custom work can not be returned.
-- [Shipping and Delivery](https://exotickarts.com/shipping.html): free delivery by truck on normal orders in the United States; custom orders get a delivery and build time quote; an adult 18+ signs.
+- [Shipping and Delivery](https://exotickarts.com/shipping.html): free delivery by truck on every order in the United States, within 22 days of the order; custom requests are priced and billed separately after the order; an adult 18+ signs.
 - [Privacy Policy](https://exotickarts.com/privacy.html): what we collect, who gets it (Stripe, Klarna if chosen, the truck company, our web and email hosts), no cookies of our own, we never sell it, email support@exotickarts.com to see or delete it.
 - [Terms of Use](https://exotickarts.com/terms.html)
 
@@ -19,7 +19,8 @@
 Both models have:
 
 - a 72 V 50 Ah lithium battery
-- a 2,500 W motor (up to 37 mph), or the 3,000 W Sport motor (up to 50 mph)
+- a 3,000 W motor, or the 4,000 W Sport motor
+- a top speed of up to 50 mph
 - three speed settings
 - 25 to 31 miles of range
 - room for up to 441 lb
