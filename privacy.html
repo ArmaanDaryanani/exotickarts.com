@@ -62,7 +62,7 @@
     <li>Your first and last name, email and phone number.</li>
     <li>Your delivery address and any delivery notes.</li>
     <li>The kart you built, how you chose to pay, and the price.</li>
-    <li>On the checkout page, your ZIP code goes to our checkout server to work out delivery.</li>
+    <li>On the checkout page, when you press Next, your details and address go to our checkout server and to Stripe. We use them to work out shipping, and we keep them so we can reach you if something goes wrong with your order.</li>
   </ul>
   <p><b>Your card</b></p>
   <ul>
@@ -226,8 +226,8 @@
   <nav data-menu-list></nav>
 </dialog>
 
-<script src="js/config.js?v=29"></script>
-<script src="js/core.js?v=25"></script>
+<script src="js/config.js?v=30"></script>
+<script src="js/core.js?v=26"></script>
 <script>
   document.querySelectorAll("[data-ic]").forEach(function (n) { n.replaceWith(Kart.icon(n.getAttribute("data-ic"))); });
   Kart.mountHeader();

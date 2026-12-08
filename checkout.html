@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/brand.css?v=2">
 <link rel="stylesheet" href="css/legal.css?v=5">
 <link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/checkout.css?v=6">
+<link rel="stylesheet" href="css/checkout.css?v=7">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -39,7 +39,8 @@
   <a class="bar-link back" id="backToOrder" href="order.html"><span data-ic="back"></span>Back to your order</a>
   <h1>Checkout</h1>
 
-  <form class="form co-form" id="coForm" novalidate>
+  <form class="form co-form" id="coForm" novalidate autocomplete="on">
+   <div class="co-step" id="stepA">
     <section class="co-sec" aria-labelledby="s1">
       <h2 id="s1"><span class="co-n">1</span>Your details</h2>
       <div class="grid2">
@@ -48,11 +49,11 @@
       </div>
       <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email" maxlength="120"><small class="err" aria-live="polite"></small></label>
       <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="24"><small class="err" aria-live="polite"></small></label>
-      <p class="fine">We use these to send your receipt and to set up delivery. <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a></p>
+      <p class="fine">We use these to send your receipt and to ship your kart. <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a></p>
     </section>
 
     <section class="co-sec" aria-labelledby="s2">
-      <h2 id="s2"><span class="co-n">2</span>Delivery address</h2>
+      <h2 id="s2"><span class="co-n">2</span>Shipping address</h2>
       <label class="field"><span>Country</span><select name="country" autocomplete="country"><option value="US">United States</option></select><small class="err" aria-live="polite"></small></label>
       <label class="field"><span>Street address</span><input type="text" name="line1" autocomplete="address-line1" maxlength="120"><small class="err" aria-live="polite"></small></label>
       <label class="field"><span>Apartment, unit or gate code (optional)</span><input type="text" name="line2" autocomplete="address-line2" maxlength="120"><small class="err" aria-live="polite"></small></label>
@@ -63,11 +64,34 @@
         <label class="field"><span id="zipLabel">ZIP code</span><input type="text" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="5"><small class="err" aria-live="polite"></small></label>
       </div>
       <label class="field"><span>Anything the driver should know? (optional)</span><input type="text" name="notes" maxlength="200"><small class="err" aria-live="polite"></small></label>
-      <p class="fine">Free delivery, in the US and to other countries. Outside the US, your country's import taxes and fees are not in the price. You pay them when your kart arrives.</p>
+    </section>
+
+    <section class="co-sec co-next">
+      <p class="fine">Press Next to see your final order. We save your details then, so we can help you if anything goes wrong.</p>
+      <button class="btn btn-primary btn-block" type="submit" id="toReview">Next</button>
+    </section>
+   </div>
+
+   <div class="co-step" id="stepB" hidden>
+    <section class="co-sec co-review" aria-labelledby="rv">
+      <div class="rv-head">
+        <h2 id="rv"><span class="co-n co-done"><span data-ic="tick"></span></span>Your details</h2>
+        <button class="rv-change" type="button" id="changeDetails">Change</button>
+      </div>
+      <div class="rv-cols">
+        <div><h3>Contact</h3><p id="rvContact"></p></div>
+        <div><h3>Ship to</h3><p id="rvAddress"></p></div>
+      </div>
     </section>
 
     <section class="co-sec" aria-labelledby="s3">
-      <h2 id="s3"><span class="co-n">3</span>Payment</h2>
+      <h2 id="s3"><span class="co-n">3</span>Shipping</h2>
+      <div class="due ship-price"><span>Shipping</span><b id="shipPrice"></b></div>
+      <p class="fine" id="shipWhy"></p>
+    </section>
+
+    <section class="co-sec" aria-labelledby="s4">
+      <h2 id="s4"><span class="co-n">4</span>Payment</h2>
       <div class="payswitch" id="paySwitch" role="radiogroup" aria-label="How do you want to pay?">
         <button type="button" role="radio" data-pay="card" aria-checked="true">Pay in full</button>
         <button type="button" role="radio" data-pay="klarna" aria-checked="false">Pay monthly</button>
@@ -87,6 +111,7 @@
       <button class="btn btn-primary btn-block" type="submit" id="place">Place order</button>
       <div class="status status-bad" id="payErr" role="alert" hidden><b></b><span></span></div>
     </section>
+   </div>
   </form>
 
   <aside class="co-side">
@@ -145,8 +170,8 @@
   <nav data-menu-list></nav>
 </dialog>
 
-<script src="js/config.js?v=29"></script>
-<script src="js/core.js?v=25"></script>
-<script src="js/checkout.js?v=19"></script>
+<script src="js/config.js?v=30"></script>
+<script src="js/core.js?v=26"></script>
+<script src="js/checkout.js?v=20"></script>
 </body>
 </html>
