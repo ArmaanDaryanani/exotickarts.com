@@ -43,16 +43,15 @@
   <div class="own-msg" id="wait"><p>One moment…</p></div>
   <div class="own-msg" id="msg" role="status" hidden><h2></h2><p></p></div>
   <form class="form" id="find" hidden novalidate>
-    <p class="own-find-lead">Bought a kart from us? Type your order number and the email you ordered with. Both are in your order email.</p>
-    <label class="field"><span>Order number</span><input type="text" name="o" placeholder="EK-1A2B3C4D5E" autocomplete="off" autocapitalize="characters" spellcheck="false"><small class="err" aria-live="polite"></small></label>
+    <p class="own-find-lead">Bought a kart from us? Type the email you ordered with. We will email you a link to write your review.</p>
     <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email"><small class="err" aria-live="polite"></small></label>
     <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
     <small class="err" id="findErr" aria-live="polite"></small>
-    <button class="btn btn-primary btn-block" type="submit" id="findGo">Continue</button>
-    <p class="fine">Only people who bought a kart can review it. Can't find your order email? Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</p>
+    <button class="btn btn-primary btn-block" type="submit" id="findGo">Email me the link</button>
+    <p class="fine">Need help? Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</p>
   </form>
   <div id="ready" hidden>
-    <div class="own-kart"><img id="kartPic" alt=""><div><b id="kartName"></b><small id="kartOrder"></small></div></div>
+    <div class="own-kart"><img id="kartPic" alt=""><div><b id="kartName"></b></div></div>
     <form class="form" id="revForm" novalidate>
       <div class="own-rate field" id="rateField"><span id="rateLabel">Your rating</span>
         <div class="own-rate-row" id="rate" role="radiogroup" aria-labelledby="rateLabel"></div>
@@ -115,6 +114,6 @@
 
 <script src="js/config.js?v=31"></script>
 <script src="js/core.js?v=28"></script>
-<script src="js/review.js?v=4"></script>
+<script src="js/review.js?v=5"></script>
 </body>
 </html>
