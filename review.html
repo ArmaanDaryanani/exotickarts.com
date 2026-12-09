@@ -20,7 +20,7 @@
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="css/checkout.css?v=8">
-<link rel="stylesheet" href="css/reviews.css?v=5">
+<link rel="stylesheet" href="css/reviews.css?v=7">
 <script>
   (function(c,l,a,r,i,t,y){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -42,6 +42,15 @@
   <p class="lead">Tell other buyers what you think. It takes about two minutes.</p>
   <div class="own-msg" id="wait"><p>One moment…</p></div>
   <div class="own-msg" id="msg" role="status" hidden><h2></h2><p></p></div>
+  <form class="form" id="find" hidden novalidate>
+    <p class="own-find-lead">Bought a kart from us? Type your order number and the email you ordered with. Both are in your order email.</p>
+    <label class="field"><span>Order number</span><input type="text" name="o" placeholder="EK-1A2B3C4D5E" autocomplete="off" autocapitalize="characters" spellcheck="false"><small class="err" aria-live="polite"></small></label>
+    <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email"><small class="err" aria-live="polite"></small></label>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+    <small class="err" id="findErr" aria-live="polite"></small>
+    <button class="btn btn-primary btn-block" type="submit" id="findGo">Continue</button>
+    <p class="fine">Only people who bought a kart can review it. Can't find your order email? Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</p>
+  </form>
   <div id="ready" hidden>
     <div class="own-kart"><img id="kartPic" alt=""><div><b id="kartName"></b><small id="kartOrder"></small></div></div>
     <form class="form" id="revForm" novalidate>
@@ -105,7 +114,7 @@
 </dialog>
 
 <script src="js/config.js?v=30"></script>
-<script src="js/core.js?v=26"></script>
-<script src="js/review.js?v=3"></script>
+<script src="js/core.js?v=27"></script>
+<script src="js/review.js?v=4"></script>
 </body>
 </html>
