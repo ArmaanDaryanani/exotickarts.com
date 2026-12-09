@@ -9,7 +9,7 @@
 - [Build the Exotic GT](https://exotickarts.com/build.html?model=gt): the modern kart, low and wide, with a big rear wing.
 - [Build the Exotic Classic](https://exotickarts.com/build.html?model=classic): the old-style kart with round lights and a smooth round body.
 - [Custom request](https://exotickarts.com/request.html): ask about custom work before ordering.
-- [Returns and Cancelling](https://exotickarts.com/returns.html): free cancelling until we start building (10% after), 14-day returns, not driven, 25% restocking fee, buyer pays the truck back, custom work can not be returned.
+- [Returns and Cancelling](https://exotickarts.com/returns.html): free cancelling until we start building (10% after), 14-day returns, not driven, 25% restocking fee, buyer pays the truck back, delivery charge not refunded, custom work can not be returned.
 - [Shipping and Delivery](https://exotickarts.com/shipping.html): by truck, in a crate, in the United States and to other countries; shipping is added at checkout (the crate weighs about 200 kg and holds a lithium battery); Exotic Karts pays duties and import fees; production, customization, shipping and delivery take about 35–45 days; custom requests are priced and billed separately after the order; an adult 18+ signs.
 - [Privacy Policy](https://exotickarts.com/privacy.html): what we collect, who gets it (Stripe, Klarna if chosen, the truck company, our web and email hosts, Meta and TikTok ad pixels, Microsoft Clarity for how people use the site), we never sell it, email support@exotickarts.com to see or delete it.
 - [Terms of Use](https://exotickarts.com/terms.html)
