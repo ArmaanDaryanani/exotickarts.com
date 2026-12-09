@@ -20,7 +20,7 @@
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="css/checkout.css?v=8">
-<link rel="stylesheet" href="css/reviews.css?v=8">
+<link rel="stylesheet" href="css/reviews.css?v=10">
 <script>
   (function(c,l,a,r,i,t,y){
     c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -42,14 +42,6 @@
   <p class="lead">Tell other buyers what you think. It takes about two minutes.</p>
   <div class="own-msg" id="wait"><p>One moment…</p></div>
   <div class="own-msg" id="msg" role="status" hidden><h2></h2><p></p></div>
-  <form class="form" id="find" hidden novalidate>
-    <p class="own-find-lead">Bought a kart from us? Type the email you ordered with. We will email you a link to write your review.</p>
-    <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email"><small class="err" aria-live="polite"></small></label>
-    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-    <small class="err" id="findErr" aria-live="polite"></small>
-    <button class="btn btn-primary btn-block" type="submit" id="findGo">Email me the link</button>
-    <p class="fine">Need help? Write to <a href="mailto:support@exotickarts.com">support@exotickarts.com</a>.</p>
-  </form>
   <div id="ready" hidden>
     <div class="own-kart"><img id="kartPic" alt=""><div><b id="kartName"></b></div></div>
     <form class="form" id="revForm" novalidate>
@@ -60,15 +52,11 @@
       <div class="field" id="filesField"><span>Photos or a video (optional)</span>
         <label class="files-pick"><input type="file" id="files" multiple accept="image/jpeg,image/png,image/webp,image/heic,image/heif,video/mp4,video/quicktime,video/webm"><span class="files-btn">Add photos or a video</span><small class="files-hint">Up to 6 photos and 1 short video (under 24 MB, about 20 seconds)</small></label>
         <ul class="own-thumbs" id="thumbs"></ul><small class="err" aria-live="polite"></small></div>
-      <div class="grid2">
-        <label class="field"><span>Name we show</span><input type="text" name="name" maxlength="40" autocomplete="off"><small class="err" aria-live="polite"></small></label>
-        <label class="field"><span>City (optional)</span><input type="text" name="city" maxlength="60" placeholder="Denver, CO" autocomplete="address-level2"></label>
-      </div>
-      <label class="agree"><input type="checkbox" name="consent" value="yes"><span>Show my review, photos and video on exotickarts.com.</span></label>
+      <label class="field"><span>Your name</span><input type="text" name="name" maxlength="40" autocomplete="given-name"><small class="err" aria-live="polite"></small></label>
       <small class="err" id="consentErr" aria-live="polite"></small>
       <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
       <button class="btn btn-primary btn-block" type="submit" id="send">Send review</button>
-      <p class="fine">We show every review, good or bad. We only take out rude words and private details like phone numbers. <a href="privacy.html">Privacy Policy</a></p>
+      <p class="fine">Your review shows on our site after we check it. <a href="privacy.html">Privacy Policy</a></p>
     </form>
   </div>
 </main>
@@ -114,6 +102,6 @@
 
 <script src="js/config.js?v=31"></script>
 <script src="js/core.js?v=28"></script>
-<script src="js/review.js?v=5"></script>
+<script src="js/review.js?v=7"></script>
 </body>
 </html>
