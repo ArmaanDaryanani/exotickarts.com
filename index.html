@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="css/brand.css?v=2">
 <link rel="stylesheet" href="css/legal.css?v=5">
 <link rel="stylesheet" href="css/menu.css?v=1">
-<link rel="stylesheet" href="css/home.css?v=9">
+<link rel="stylesheet" href="css/home.css?v=10">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -68,7 +68,12 @@
 
   <section class="cont band" id="start" hidden>
     <div class="cont-card">
-      <div class="cont-pic"><img id="contPic" src="img/home/side.jpg" alt="" width="2000" height="1116" loading="lazy"></div>
+      <div class="cont-pic"><picture>
+            <source media="(max-width: 759px)" srcset="img/home/welcome-night-high.jpg">
+            <source media="(max-width: 999px)" srcset="img/home/welcome-night-wide.jpg">
+            <source media="(max-width: 1299px)" srcset="img/home/welcome-night-high.jpg">
+            <img id="contPic" src="img/home/welcome-night.jpg?v=2" alt="" width="2000" height="1611" loading="lazy">
+          </picture></div>
       <div class="cont-panel" data-reveal="late">
         <h2 id="contTitle">Welcome back</h2>
         <p id="contText">Do you want to keep going with your build?</p>
@@ -179,6 +184,6 @@
 
 <script src="js/config.js?v=30"></script>
 <script src="js/core.js?v=26"></script>
-<script src="js/home.js?v=20"></script>
+<script src="js/home.js?v=21"></script>
 </body>
 </html>
